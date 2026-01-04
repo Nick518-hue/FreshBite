@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FreshBite Bakery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+
+  <div class="nav-left">
+    <div id="menuToggle" class="menu-toggle">☰</div>
+    <div class="logo">FreshBite</div>
+  </div>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" onclick="closeMenu()">Home</a></li>
+    <li><a href="#about" onclick="closeMenu()">About Us</a></li>
+    <li><a href="#products" onclick="closeMenu()">Our Products</a></li>
+    <li><a href="#contact" onclick="closeMenu()">Contact Us</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <span id="cart-icon"><span class="cart">🛒</span> <span class="cart-count" id="cart-count">0</span></span>
+    <button id="themeBtn" class="theme">🌞</button>
+  </div>
+
+</nav>
+
+<section id="home" class="home">
+  <h1>FreshBite Bakery</h1>
+  <p id="greeting"></p>
+  <h2 class="tagline">
+    Where every bite is baked with love, warmth, and unforgettable flavor 🥐🍰
+  </h2>
+
+  <p id="greeting"></p>
+
+  <p class="intro-text">
+    At FreshBite Bakery, we combine traditional baking techniques with modern creativity to deliver 
+    cakes, pastries, and breads that turn ordinary moments into sweet memories. 
+    Whether you're celebrating a milestone or simply craving something delicious, 
+    our ovens are always warm and waiting for you.
+  </p>
+</section>
+<section id="products" class="products">
+    <h2>Our Products</h2>
+<div class="product-grid">
+
+
+  <!-- Cakes -->
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec">
+    <h3>Chocolate Cake</h3>
+    <p class="desc">Rich chocolate layers topped with smooth ganache.</p>
+    <p>KES 1200</p>
+    <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587">
+    <h3>Vanilla Cake</h3>
+    <p class="desc">Soft vanilla sponge with creamy butter frosting.</p>
+    <p>KES 1000</p>
+    <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="images/Red Velvet Cake.png">
+    <h3>Red Velvet Cake</h3>
+    <p class="desc">Classic red velvet layered with cream cheese icing.</p>
+    <p>KES 1400</p>
+    <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="images/Black Forest Cake.png">
+    <h3>Black Forest Cake</h3>
+    <p class="desc">Chocolate cake with cherries and whipped cream.</p>
+    <p>KES 1500</p>
+    <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <!-- Pastries -->
+  <div class="product">
+    <img src="images/Butter Croissants.png">
+    <h3>Butter Croissants</h3>
+    <p class="desc">Flaky French pastry with buttery aroma.</p>
+    <p>KES 250</p>
+    <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="images/Cupcakes (6 pcs).png">
+    <h3>Cupcakes (6 pcs)</h3>
+    <p class="desc">Assorted flavors topped with creamy frosting.</p>
+    <p>KES 400</p>
+    <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="images/Fruit Muffine.png">
+    <h3>Fruit Muffins</h3>
+    <p class="desc">Moist muffins loaded with fresh fruits.</p>
+    <p>KES 300</p>
+    <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="images/Donuts (4 pcs).png">
+    <h3>Donuts (4 pcs)</h3>
+    <p class="desc">Soft donuts glazed and sprinkled with sugar.</p>
+    <p>KES 350</p>
+    <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <!-- Bread -->
+  <div class="product">
+    <img src="images/White Bread.png">
+    <h3>White Bread</h3>
+    <p class="desc">Freshly baked soft loaf for everyday meals.</p>
+    <p>KES 150</p>
+    <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="images/Brown Bread.png">
+    <h3>Brown Bread</h3>
+    <p class="desc">Healthy whole-wheat loaf rich in fiber.</p>
+    <p>KES 180</p>
+    <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="images/Garlic Bread.png">
+    <h3>Garlic Bread</h3>
+    <p class="desc">Oven-toasted bread infused with garlic butter.</p>
+    <p>KES 220</p>
+    <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <!-- Extras -->
+  <div class="product">
+    <img src="images/Cookies (Pack).png">
+    <h3>Cookies (Pack)</h3>
+    <p class="desc">Crunchy cookies with chocolate chips.</p>
+    <p>KES 280</p>
+    <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="images/Cinnamon Rolls.png">
+    <h3>Cinnamon Rolls</h3>
+    <p class="desc">Warm rolls drizzled with vanilla glaze.</p>
+    <p>KES 320</p>
+    <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb">
+    <h3>Cheesecake</h3>
+    <p class="desc">Creamy cheesecake with buttery biscuit base.</p>
+    <p>KES 1300</p>
+    <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="product">
+  <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468">
+  <h3>Hot Coffee</h3>
+  <p class="desc">Freshly brewed premium coffee.</p>
+  <p>KES 200</p>
+  <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+  <h3>Cappuccino</h3>
+  <p class="desc">Smooth espresso with creamy foam.</p>
+  <p>KES 250</p>
+  <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772">
+  <h3>Latte</h3>
+  <p class="desc">Classic milk coffee with rich aroma.</p>
+  <p>KES 260</p>
+  <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="images/Milkshake.png">
+  <h3>Milkshake</h3>
+  <p class="desc">Cold blended shake with chocolate & vanilla.</p>
+  <p>KES 300</p>
+  <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+</div>
+
+<!-- Breakfast -->
+<div class="product">
+  <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2">
+  <h3>Breakfast Combo</h3>
+  <p class="desc">Eggs, toast, sausage & hot tea.</p>
+  <p>KES 550</p>
+  <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0">
+  <h3>Pancakes</h3>
+  <p class="desc">Soft pancakes served with honey & butter.</p>
+  <p>KES 420</p>
+  <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b">
+  <h3>Waffles</h3>
+  <p class="desc">Golden waffles topped with syrup.</p>
+  <p>KES 450</p>
+  <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+</div>
+
+<!-- Snacks -->
+<div class="product">
+  <img src="https://images.unsplash.com/photo-1604909052743-94e838986d24">
+  <h3>Meat Pie</h3>
+  <p class="desc">Flaky pastry stuffed with seasoned meat.</p>
+  <p>KES 220</p>
+  <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="images/Samosa (4 pcs).png">
+  <h3>Samosa (4 pcs)</h3>
+  <p class="desc">Crispy samosas with spicy filling.</p>
+  <p>KES 200</p>
+  <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+  <img src="images/Spring Rolls.png">
+  <h3>Spring Rolls</h3>
+  <p class="desc">Crunchy rolls filled with vegetables.</p>
+  <p>KES 240</p>
+  <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+</div>
+
+<!-- Desserts -->
+<div class="product">
+  <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb">
+  <h3>Chocolate Brownies</h3>
+  <p class="desc">Soft fudgy brownies topped with cocoa.</p>
+  <p>KES 380</p>
+  <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+</div>
+</div>
+</section>
+
+
+
+<section id="about" class="about">
+  <h2>About Us</h2>
+
+  <p class="about-intro">
+    FreshBite Bakery is more than just a bakery — we are a place where passion meets precision and every recipe
+    tells a story. Since our founding, we have remained committed to crafting products that bring comfort,
+    connection, and celebration into everyday life.
+  </p>
+
+  <div class="about-grid">
+
+    <div class="about-card">
+      <h3>🎯 Our Mission</h3>
+      <p>
+        To provide our customers with consistently fresh, high-quality baked goods while maintaining a warm,
+        welcoming environment built on trust, integrity, and exceptional service.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>🌍 Our Vision</h3>
+      <p>
+        To become a household name in the baking industry, known for innovation, reliability, and unforgettable
+        flavors that bring people together across communities.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>🚀 Our Goals</h3>
+      <p>
+        To expand our product range, grow our physical and online presence, support local suppliers, and build
+        a brand that represents excellence, creativity, and sustainability.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>💡 Our Values</h3>
+      <p>
+        We believe in honesty, teamwork, creativity, customer respect, and continuous improvement.
+        These values guide every decision we make and every product we create.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>🧑‍🍳 Our Team</h3>
+      <p>
+        Our talented bakers, designers, and service staff work together with dedication and pride to deliver
+        an experience that feels personal, joyful, and unforgettable.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>🌱 Our Promise</h3>
+      <p>
+        We promise to use only the finest ingredients, follow strict hygiene standards, and continuously improve
+        our recipes so every visit to FreshBite Bakery is better than the last.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+
+  <p class="contact-intro">
+    Have a question, feedback, or a special order in mind?  
+    We’d love to hear from you — our team is always ready to help!
+  </p>
+
+  <div class="contact-wrapper">
+
+    <div class="contact-info">
+      <h3>📍 Visit Us</h3>
+      <p>FreshBite Bakery<br>
+      Nairobi, Kenya</p>
+
+      <h3>📞 Call Us</h3>
+      <p>+254 700 123 456</p>
+
+      <h3>✉️ Email</h3>
+      <p>hello@freshbitebakery.com</p>
+
+      <h3>🕒 Opening Hours</h3>
+      <p>
+        Monday - Saturday: 7:00 AM – 8:00 PM <br>
+        Sunday: 9:00 AM – 5:00 PM
+      </p>
+    </div>
+
+    <form class="contact-form" onsubmit="return validateForm()">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="Email Address" required>
+      <input type="text" placeholder="Subject" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+  </div>
+</section>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
